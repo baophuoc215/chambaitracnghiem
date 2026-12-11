@@ -20,7 +20,7 @@ Yêu cầu Android 10 trở lên. Chưa có bản cho iPhone.
 Chỉ đọc đúng mẫu phiếu mà ứng dụng hỗ trợ. Kết quả nhận dạng có thể sai,
 hãy kiểm tra lại trước khi công bố điểm.
 
-[Trang chủ](https://chambaitn.vercel.app) ·
-[Quyền riêng tư](https://chambaitn.vercel.app/privacy.html)
+[Trang chủ](https://chambaitracnghiem-red.vercel.app) ·
+[Quyền riêng tư](https://chambaitracnghiem-red.vercel.app/privacy.html)
 
 © 2026 baophuoc215. Không được đem bán
